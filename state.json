@@ -1,7 +1,6 @@
 {
  "seen_news": {
   "AAPL": [
-   "82b084a2-7804-329b-a9d5-f923f07e73aa",
    "3e67eb38-fafa-34e5-83c1-bd2a1c36e1e2",
    "a372ba43-37c2-310c-a7f2-e591057838b0",
    "0d2d77b8-c827-4b19-a006-29fbe6538957",
@@ -200,7 +199,8 @@
    "9cce08bc-70f8-37d0-9eec-1cb154ac3c83",
    "3cefa63c-3a84-3202-b22d-3731220218dc",
    "c9a4cb42-b0c3-3484-aed0-e3b666cf8ffd",
-   "9505ecdc-67da-33f6-8b43-576844f83b63"
+   "9505ecdc-67da-33f6-8b43-576844f83b63",
+   "c8ef4e14-7a8e-37d0-826f-10a40d48784b"
   ],
   "NVDA": [
    "7f3b10a2-bb7a-4a0a-b01c-dcbad8a17630",
@@ -405,8 +405,6 @@
    "52ee6310-302e-4cbd-9149-1489b71c41b2"
   ],
   "TSLA": [
-   "e43c3a5e-6f80-37d1-aaf3-b12a30303561",
-   "0916234c-bcaf-36d7-8178-30b637dacb4c",
    "25fc465c-3b87-3752-a7d0-aa08cc8875ee",
    "8af5106a-1f17-3fc7-a313-99995726e173",
    "9eb145bf-bb3b-322b-b022-8606f899ba46",
@@ -604,13 +602,11 @@
    "ced427dd-111a-3bbb-aa30-def177a1521f",
    "4ad2ce48-47de-3af3-879a-2cbb0fca5234",
    "ca5dc732-bfee-33e5-a27e-46cc53549bd1",
-   "211f12fe-dbb9-3d23-b09f-6c0d1dee5244"
+   "211f12fe-dbb9-3d23-b09f-6c0d1dee5244",
+   "5a72c05e-d23f-4640-a9a8-d17433215f0f",
+   "ebb47e74-9200-3f5f-9f87-5f989b5bf35b"
   ],
   "MSFT": [
-   "8966c28b-5797-3a88-8c32-01d28a7b29a1",
-   "9f60ba2d-81c4-351c-8a44-b10580aa5787",
-   "8f494b08-2df0-316f-8e45-00018eb7b0e1",
-   "861fe875-52e9-31f9-8e9a-b879bca7d796",
    "04da2c81-3de5-3ff0-bb2d-6210189e6e20",
    "8ca678d6-e8e7-4fcd-bc5a-d5bc59ef7c10",
    "c3f9f1e9-59f1-347b-9c67-11d709435f25",
@@ -806,7 +802,11 @@
    "8494e711-ae39-380a-8cbc-ed5b74759d3e",
    "9cce08bc-70f8-37d0-9eec-1cb154ac3c83",
    "c9a4cb42-b0c3-3484-aed0-e3b666cf8ffd",
-   "0747688e-49db-35c6-8e6d-ef09c79e0ce7"
+   "0747688e-49db-35c6-8e6d-ef09c79e0ce7",
+   "810fb688-1760-367a-86f7-b684fd93b17f",
+   "40d5d254-d112-4cb3-aa68-d81f9eb6c55b",
+   "7940caad-ea53-3ab3-98e0-bc8b37ecf5fb",
+   "c99a54d3-8e55-4abd-b81f-bcb3e523bfdd"
   ]
  },
  "alerted": {
